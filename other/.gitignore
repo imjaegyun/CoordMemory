@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+*.log
+
+# Generated experiment outputs
+**/outputs/
+
+# Checkpoints and model artifacts
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.onnx
+*.gguf
+checkpoint*/
+best_checkpoint/
+final_checkpoint/
+lora_adapter/
+
+# Generated metrics/config snapshots
+train_args.json
+dataset_summary.json
+final_status.json
+best_metrics.json
+metrics.json
+predictions.json
+predictions.jsonl
+
