@@ -5,6 +5,10 @@ Clean-room experiment for coordinate-supervised latent evidence memory.
 This branch intentionally does not import `sera.*` modules. It uses only
 PyTorch, Transformers, PEFT, PIL, and Qwen-VL utility code.
 
+Detailed method note: [METHOD.md](METHOD.md)
+
+Earlier latent memory experiment history: [LATENT_MEMORY_HISTORY.md](LATENT_MEMORY_HISTORY.md)
+
 ## Goal
 
 Train a Qwen2.5-VL student to produce an explicit evidence coordinate scaffold
@@ -52,4 +56,3 @@ Main training entry:
 ```bash
 other/coord_latent_memory_v1/train.py
 ```
-
